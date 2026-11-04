@@ -34,8 +34,8 @@ Otwartoźródłowy odpowiednik [LightBurn](https://lightburnsoftware.com/) dla g
 * **Urządzenia:** profil dla każdej maszyny; GRBL i Marlin przez port szeregowy lub TCP (ser2net); Ruida i Trocen przez eksport PLT / DXF.
 * **Pomocnicze:** widok z kamery ze zdjęciami, wideo i nagrywaniem poklatkowym (MJPEG, RTSP, UDP, RTP, RTMP), nakładka z kamery z wyrównaniem czterech rogów zapisywana w projekcie, G-code jako edytowalny tekst, galeria 310 clipartów z wyszukiwaniem online.
 * **Obszar roboczy:** karty rysunków, podglądu, G-code i kamery w maksymalnie trzech panelach; kartę można otworzyć we własnym oknie.
-* **Interfejs:** 30 języków (English, Polski, Deutsch, Italiano, Suomi, 中文, हिन्दी i 23 inne europejskie) i 14 schematów kolorów.
+* **Interfejs:** 30 języków (English, Polski, Deutsch, Italiano, Suomi, 中文, हिन्दी i 23 inne europejskie) i 18 schematów kolorów.
 
 > ⚠️ **Bezpieczeństwo:** lasery są niebezpieczne. Testuj G-code przy niskiej mocy, noś okulary ochronne, nie zostawiaj pracującej maszyny bez nadzoru. Zobacz [Bezpieczeństwo i ograniczenia](Bezpieczenstwo-i-ograniczenia).
 
-Najnowsza wersja: **v0.5.9** · [Wydania](https://github.com/michalsarna/LightCreator/releases) · [Zgłoszenia](https://github.com/michalsarna/LightCreator/issues) · Licencja: [MIT](https://github.com/michalsarna/LightCreator/blob/main/LICENSE) lub [Apache-2.0](https://github.com/michalsarna/LightCreator/blob/main/LICENSE-APACHE), do wyboru
+Najnowsza wersja: **v0.6.0** · [Wydania](https://github.com/michalsarna/LightCreator/releases) · [Zgłoszenia](https://github.com/michalsarna/LightCreator/issues) · Licencja: [MIT](https://github.com/michalsarna/LightCreator/blob/main/LICENSE) lub [Apache-2.0](https://github.com/michalsarna/LightCreator/blob/main/LICENSE-APACHE), do wyboru
